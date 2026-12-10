@@ -26,5 +26,5 @@ A proof-of-concept churn modeling and targeted retention framework for **Company
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/alaafahim2004/telecom-churn-retention-plan.git](https://github.com/alaafahim2004/telecom-churn-retention-plan.git)
+   git clone https://github.com/alaafahim2004/telecom-churn-retention-plan.git
    cd telecom-churn-retention-plan
