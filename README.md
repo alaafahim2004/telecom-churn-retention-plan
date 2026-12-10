@@ -19,6 +19,7 @@ A proof-of-concept churn modeling and targeted retention framework for **Company
 
 * `churn_prediction_modeling.ipynb` — End-to-end Python notebook covering data exploration, feature engineering, model training/evaluation, and expected-value retention simulations.
 * `retention_strategy_deck.pdf` — Presentation deck summarizing the business problem, analytical findings, targeting economics, and pilot design.
+* `requirements.txt` — Python dependencies required to run the notebook locally.
 
 ---
 
@@ -28,3 +29,13 @@ A proof-of-concept churn modeling and targeted retention framework for **Company
    ```bash
    git clone https://github.com/alaafahim2004/telecom-churn-retention-plan.git
    cd telecom-churn-retention-plan
+   ```
+2. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. **Open the notebook:**
+   ```bash
+   jupyter notebook
+   ```
+   *(Note: Raw dataset files are not included in this repository; place `Client.csv` and `Record.csv` in the working directory if re-running from scratch.)*
