@@ -10,15 +10,15 @@ A proof-of-concept churn modeling and targeted retention framework for **Company
 * **Exploratory Data Analysis (EDA):**
   * **Handset Age Cliff:** Churn rises from roughly **40%** on newer handsets to **56%** once handset age (`eqpdays`) exceeds ~300 days, holding across tenure segments and peaking around 10–12 months of tenure.
   * **Usage Shifts & Support Silence:** Recent-versus-lifetime usage changes (`Change in minutes`) and lack of customer care contact (52% churn for non-callers vs. 45% for 3+ calls/month) emerge as practical behavioral signals alongside third-party household missingness caveats.
-* **Model Comparison (80/20 Train/Test Split, 20,000 Test Customers):** Benchmarked Logistic Regression, Random Forest, and **XGBoost**. **XGBoost** achieved the strongest performance with **0.698 test ROC-AUC**, **0.684 PR-AUC**, and **1.60× top-decile lift**.
-* **Expected-Value Targeting & Rollout Plan:** Ranks prospects by net expected value ($\text{Risk} \times \text{Save Chance} \times \text{Customer Value} - \text{Offer Cost}$), showing that blanket offers lose money at realistic churn levels ($\le 3\%$) while targeted model-driven offers remain profitable. Proposes a **10-week pilot** with a **20% random holdout** and a Week 11 go/no-go gate ($\ge 10\%$ save rate and positive net gain per contacted customer).
+* **Model Comparison (80/20 Train/Test Split, 20,000 Test Customers):** Benchmarked Logistic Regression, Random Forest, and **XGBoost**. **XGBoost** achieved the strongest performance with **0.698 test ROC-AUC**, **0.684 PR-AUC**, and **1.60x top-decile lift**.
+* **Expected-Value Targeting & Rollout Plan:** Ranks prospects by net expected value (`Risk x Save Chance x Customer Value - Offer Cost`), showing that blanket offers lose money at realistic churn levels (3% or lower) while targeted model-driven offers remain profitable. Proposes a **10-week pilot** with a **20% random holdout** and a Week 11 go/no-go gate (at least 10% save rate and positive net gain per contacted customer).
 
 ---
 
 ## Repository Contents
 
 * `churn_prediction_modeling.ipynb` — End-to-end Python notebook covering data exploration, feature engineering, model training/evaluation, and expected-value retention simulations.
-* `retention_strategy_deck.pdf`  — Presentation deck summarizing the business problem, analytical findings, targeting economics, and pilot design.
+* `retention_strategy_deck.pdf` — Presentation deck summarizing the business problem, analytical findings, targeting economics, and pilot design.
 
 ---
 
