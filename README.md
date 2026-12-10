@@ -17,8 +17,8 @@ A proof-of-concept churn modeling and targeted retention framework for **Company
 
 ## Repository Contents
 
-* `churn_prediction_modeling.ipynb` *(or `AlaaAhmedFahim.ipynb`)* — End-to-end Python notebook covering data exploration, feature engineering, model training/evaluation, and expected-value retention simulations.
-* `retention_strategy_deck.pdf` *(or `AlaaAhmedFahim.pdf`)* — Presentation deck summarizing the business problem, analytical findings, targeting economics, and pilot design.
+* `churn_prediction_modeling.ipynb` — End-to-end Python notebook covering data exploration, feature engineering, model training/evaluation, and expected-value retention simulations.
+* `retention_strategy_deck.pdf`  — Presentation deck summarizing the business problem, analytical findings, targeting economics, and pilot design.
 
 ---
 
